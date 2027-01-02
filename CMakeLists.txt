@@ -128,6 +128,7 @@ recomp_target_launcher_ui(FinalFantasyVSNESRecomp CONSOLE snes
 # RecompLauncherCGameInfo.
 target_sources(FinalFantasyVSNESRecomp PRIVATE
     ${SNESRECOMP_ROOT}/host/snesrecomp_codegen_host.c)
+target_sources(FinalFantasyVSNESRecomp PRIVATE src/loc_res_mod.c)
 target_include_directories(FinalFantasyVSNESRecomp PRIVATE
     ${SNESRECOMP_ROOT}/host
     ${RECOMP_UI_ROOT}/src)
